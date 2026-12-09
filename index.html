@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Salão Fios e Formas | Will, o Rei da Progressiva | Assis Brasil, Porto Alegre</title>
+<meta name="description" content="Escova progressiva de longa duração, cortes, coloração, nails e barba na Av. Assis Brasil, em frente ao Bourbon. Nota 4,9 no Google. Avalie seu cabelo pelo WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --branco:#fff; --rosado:#FDF8FA; --grafite:#18181B; --pink:#D9266E; --pink-esc:#B81D5B; --ouro:#D4AF37;
+  --texto:#3b3b42; --suave:#6e6a72;
+  --serif:'Playfair Display',Georgia,serif;
+  --sans:'Plus Jakarta Sans',Inter,system-ui,-apple-system,'Segoe UI',sans-serif;
+  --raio:20px; --sombra:0 16px 40px rgba(217,38,110,.14);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{font-family:var(--sans);background:var(--branco);color:var(--texto);line-height:1.65;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--pink);outline-offset:3px}
+.wrap{width:min(1120px,100% - 40px);margin-inline:auto}
+section{padding:72px 0}
+h1,h2,h3{font-family:var(--serif);color:var(--grafite);line-height:1.15}
+h2{font-size:clamp(1.9rem,5vw,2.8rem);margin-bottom:14px}
+.lead{color:var(--suave);max-width:56ch}
+.centro{text-align:center}.centro .lead{margin-inline:auto}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:15px 28px;border-radius:999px;font:700 .95rem var(--sans);text-decoration:none;border:2px solid transparent;transition:transform .25s,box-shadow .25s,background .25s,color .25s}
+.btn-pink{background:linear-gradient(135deg,var(--pink),var(--pink-esc));color:#fff;box-shadow:0 8px 22px rgba(217,38,110,.3)}
+.btn-pink:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(217,38,110,.4)}
+.btn-contorno{border-color:var(--pink);color:var(--pink-esc);background:transparent}
+.btn-contorno:hover{background:var(--pink);color:#fff}
+.btn-sm{padding:10px 20px;font-size:.85rem}
+
+header{position:fixed;inset:0 0 auto 0;z-index:50;background:rgba(255,255,255,.95);backdrop-filter:blur(8px);border-bottom:1px solid #f1dbe5}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:70px}
+.logo{text-decoration:none;line-height:1.15}
+.logo b{display:block;font:700 1.2rem var(--serif);color:var(--grafite);letter-spacing:.04em}
+.logo b i{color:var(--pink);font-style:normal}
+.logo small{font-size:.7rem;color:var(--suave)}
+.logo small em{font-style:normal;color:#9a7b12;font-weight:600}
+.ref{display:none;font-size:.82rem;color:var(--pink-esc);font-weight:600}
+
+.hero{padding:112px 0 64px;background:linear-gradient(180deg,var(--rosado),var(--branco))}
+.hero .wrap{display:grid;gap:40px;align-items:center}
+.selo{display:inline-block;padding:8px 16px;border-radius:999px;background:#fff;border:1.5px solid var(--pink);color:var(--pink-esc);font-size:.82rem;font-weight:700;margin-bottom:20px}
+.hero h1{font-size:clamp(2.2rem,6.4vw,3.8rem);margin-bottom:18px}
+.hero p{color:var(--suave);max-width:50ch;margin-bottom:28px}
+.foto{position:relative}
+.foto img{width:100%;aspect-ratio:5/4;object-fit:cover;border-radius:var(--raio);box-shadow:var(--sombra);border:6px solid #fff}
+.flutuante{position:absolute;left:-6px;bottom:22px;background:var(--grafite);color:#fff;padding:10px 18px;border-radius:0 999px 999px 0;font-size:.85rem;font-weight:600;border-left:4px solid var(--ouro)}
+
+.rei{background:var(--grafite);color:#d9d6dc}
+.rei h2{color:#fff}
+.rei .coroa{display:inline-block;font:italic 600 1.05rem var(--serif);color:var(--ouro);margin-bottom:12px}
+.pilares{display:grid;gap:20px;margin-top:40px}
+.pilar{background:#232328;border-radius:var(--raio);padding:30px;border-top:3px solid var(--ouro)}
+.pilar h3{color:#fff;font-size:1.4rem;margin-bottom:10px}
+.pilar p{font-size:.95rem}
+
+.servicos{background:var(--rosado)}
+.grid{display:grid;gap:22px;margin-top:40px}
+.card{background:#fff;border-radius:var(--raio);overflow:hidden;box-shadow:0 8px 26px rgba(24,24,27,.07);display:flex;flex-direction:column;transition:transform .3s,box-shadow .3s}
+.card:hover{transform:translateY(-4px);box-shadow:var(--sombra)}
+.card img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.corpo{padding:26px;display:flex;flex-direction:column;gap:10px;flex:1}
+.corpo h3{font-size:1.45rem}
+.corpo p{color:var(--suave);font-size:.95rem;flex:1}
+.corpo .btn{align-self:flex-start;margin-top:8px}
+.destaque{border:2px solid var(--ouro)}
+.tag{align-self:flex-start;background:var(--ouro);color:var(--grafite);font-size:.75rem;font-weight:700;padding:4px 12px;border-radius:999px}
+.sem-foto{background:linear-gradient(135deg,#fbe3ec,#fff);display:flex;align-items:center;justify-content:center;aspect-ratio:16/10;font:italic 600 1.3rem var(--serif);color:var(--pink-esc);text-align:center;padding:20px}
+
+.antes{background:var(--branco)}
+.vaga{margin-top:36px;display:grid;gap:16px}
+.vaga div{aspect-ratio:4/3;border:2px dashed #e7b9cc;border-radius:var(--raio);background:var(--rosado);display:flex;align-items:center;justify-content:center;color:var(--suave);font-size:.9rem;text-align:center;padding:20px}
+/* ANTES E DEPOIS DAS PROGRESSIVAS: substitua cada <div> acima por
+   <img src="antes-1.jpg" alt="Cabelo antes da progressiva"> e <img src="depois-1.jpg" alt="Cabelo depois da progressiva">
+   (arquivos na mesma pasta do index.html). */
+
+.salao .wrap{display:grid;gap:40px;align-items:center}
+.salao img{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:var(--raio);box-shadow:var(--sombra);border:6px solid #fff}
+.lista{list-style:none;margin:24px 0 28px;display:grid;gap:14px}
+.lista li{padding-left:28px;position:relative}
+.lista li::before{content:"✓";position:absolute;left:0;color:var(--pink);font-weight:700}
+.lista strong{color:var(--grafite)}
+
+.depo{background:var(--rosado)}
+.depoimentos{display:grid;gap:22px;margin-top:40px}
+blockquote{background:#fff;border-radius:var(--raio);padding:30px;box-shadow:0 8px 26px rgba(24,24,27,.07);display:flex;flex-direction:column;gap:14px}
+.estrelas{color:var(--ouro);letter-spacing:3px;font-size:1.1rem}
+blockquote p{font-size:1rem;color:var(--grafite)}
+blockquote cite{font-style:normal;font-weight:700;color:var(--pink-esc);font-size:.92rem}
+
+.contato{background:var(--grafite);color:#d9d6dc}
+.contato h2{color:#fff}
+.contato .wrap{display:grid;gap:34px}
+.info{display:grid;gap:18px;margin:24px 0}
+.info dt{font:700 1.15rem var(--serif);color:var(--ouro)}
+.info dd{color:#ece9ef}
+.botoes{display:flex;flex-wrap:wrap;gap:12px}
+.mapa{border-radius:var(--raio);overflow:hidden;min-height:340px;border:3px solid var(--pink)}
+.mapa iframe{width:100%;height:100%;min-height:340px;border:0;display:block}
+footer{background:#0f0f11;color:#9a96a0;text-align:center;padding:24px 20px;font-size:.82rem}
+
+.zap{position:fixed;right:18px;bottom:18px;z-index:60;width:56px;height:56px;border-radius:50%;background:#25a85a;display:flex;align-items:center;justify-content:center;box-shadow:0 8px 22px rgba(0,0,0,.28);transition:transform .25s}
+.zap:hover{transform:scale(1.08)}
+.zap svg{width:29px;height:29px;fill:#fff}
+
+@media(min-width:720px){
+  .grid,.depoimentos{grid-template-columns:repeat(2,1fr)}
+  .vaga{grid-template-columns:repeat(2,1fr)}
+  .ref{display:block}
+}
+@media(min-width:960px){
+  section{padding:100px 0}
+  .hero{padding:148px 0 96px}
+  .hero .wrap{grid-template-columns:1.05fr .95fr;gap:60px}
+  .pilares,.depoimentos{grid-template-columns:repeat(3,1fr)}
+  .grid{grid-template-columns:repeat(4,1fr)}
+  .salao .wrap{grid-template-columns:.9fr 1.1fr;gap:64px}
+  .contato .wrap{grid-template-columns:1fr 1.1fr;gap:56px}
+}
+@media(max-width:560px){.logo small{font-size:.62rem}.btn-sm{padding:9px 14px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#inicio" aria-label="Fios e Formas, Will, Rei da Progressiva">
+      <b>FIOS <i>&amp;</i> FORMAS</b>
+      <small>Will, <em>Rei da Progressiva</em></small>
+    </a>
+    <span class="ref">Em frente ao Bourbon Assis Brasil</span>
+    <a class="btn btn-pink btn-sm" href="https://wa.me/5551996504002?text=Ol%C3%A1%20Will!%20Vi%20o%20site%20do%20Sal%C3%A3o%20Fios%20e%20Formas%20e%20gostaria%20de%20saber%20valores%20e%20hor%C3%A1rios%20para%20progressiva." target="_blank" rel="noopener">WhatsApp</a>
+  </div>
+</header>
+
+<main>
+<!-- HERO -->
+<section class="hero" id="inicio">
+  <div class="wrap">
+    <div>
+      <span class="selo">★ 4,9 no Google Maps • 153 clientes apaixonadas</span>
+      <h1>Liso perfeito, brilho intenso e durabilidade real com o Rei da Progressiva</h1>
+      <p>No coração da Assis Brasil (em frente ao Bourbon). Ambiente alto astral, atendimento acolhedor e resultados que duram desde a primeira lavagem.</p>
+      <a class="btn btn-pink" href="https://wa.me/5551996504002?text=Ol%C3%A1%20Will!%20Vi%20o%20site%20do%20Sal%C3%A3o%20Fios%20e%20Formas%20e%20gostaria%20de%20saber%20valores%20e%20hor%C3%A1rios%20para%20progressiva." target="_blank" rel="noopener">Avaliar meu cabelo no WhatsApp</a>
+    </div>
+    <div class="foto">
+      <!-- FOTO: salão amplo com cadeiras pink -->
+      <img src="salao-cadeiras.jpg" alt="Salão amplo e claro com bancada de espelhos e cadeiras rosa pink" width="675" height="547">
+      <span class="flutuante">Salão amplo e climatizado</span>
+    </div>
+  </div>
+</section>
+
+<!-- POR QUE A PROGRESSIVA DO WILL -->
+<section class="rei" id="progressiva">
+  <div class="wrap">
+    <div class="centro">
+      <span class="coroa">♛ Rei da Progressiva</span>
+      <h2>Por que a progressiva do Will é referência?</h2>
+      <p class="lead">Três motivos que as clientes repetem nas avaliações.</p>
+    </div>
+    <div class="pilares">
+      <article class="pilar">
+        <h3>Durabilidade surpreendente</h3>
+        <p>Alisa de verdade e mantém o efeito por muito mais tempo, mesmo depois de várias lavagens.</p>
+      </article>
+      <article class="pilar">
+        <h3>Clima leve e alto astral</h3>
+        <p>“Não tenho clientes, tenho amigas.” Um atendimento divertido, que funciona como terapia.</p>
+      </article>
+      <article class="pilar">
+        <h3>Localização imbatível</h3>
+        <p>Av. Assis Brasil, 25, bem em frente ao Bourbon Assis Brasil. Fácil de achar e de chegar.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- SERVIÇOS -->
+<section class="servicos" id="servicos">
+  <div class="wrap">
+    <div class="centro">
+      <h2>Serviços completos para você</h2>
+      <p class="lead">Escolha o serviço e chame no WhatsApp para agendar.</p>
+    </div>
+    <div class="grid">
+      <article class="card destaque">
+        <div class="sem-foto">Progressiva do Will</div>
+        <div class="corpo">
+          <span class="tag">Carro-chefe</span>
+          <h3>Progressiva do Will</h3>
+          <p>Escova progressiva de longa duração: cabelo liso, com brilho e movimento natural.</p>
+          <a class="btn btn-pink btn-sm" href="https://wa.me/5551996504002?text=Ol%C3%A1%20Will!%20Quero%20agendar%20a%20Progressiva." target="_blank" rel="noopener">Agendar progressiva</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="sem-foto">Cortes &amp; Cor</div>
+        <div class="corpo">
+          <h3>Tratamentos, cortes e coloração</h3>
+          <p>Corte, química e coloração com cuidado para manter o cabelo saudável.</p>
+          <a class="btn btn-contorno btn-sm" href="https://wa.me/5551996504002?text=Ol%C3%A1!%20Quero%20agendar%20Corte%2C%20Tratamento%20ou%20Colora%C3%A7%C3%A3o." target="_blank" rel="noopener">Agendar horário</a>
+        </div>
+      </article>
+      <article class="card">
+        <!-- FOTO: espaço nails -->
+        <img src="espaco-unhas.jpg" alt="Espaço de nails com expositor iluminado de esmaltes" loading="lazy">
+        <div class="corpo">
+          <h3>Espaço Nails: unhas e esmalteria</h3>
+          <p>Expositor com ampla variedade de esmaltes e esterilização profissional.</p>
+          <a class="btn btn-contorno btn-sm" href="https://wa.me/5551996504002?text=Ol%C3%A1!%20Quero%20agendar%20Unhas." target="_blank" rel="noopener">Agendar unhas</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="sem-foto">Com o Cris</div>
+        <div class="corpo">
+          <h3>Corte masculino e barba</h3>
+          <p>Corte e barba com o Cris, no mesmo ambiente acolhedor.</p>
+          <a class="btn btn-contorno btn-sm" href="https://wa.me/5551996504002?text=Ol%C3%A1!%20Quero%20agendar%20Corte%20e%20Barba%20com%20o%20Cris." target="_blank" rel="noopener">Agendar com o Cris</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ANTES E DEPOIS (espaço reservado) -->
+<section class="antes" id="resultados">
+  <div class="wrap centro">
+    <h2>Antes e depois</h2>
+    <p class="lead">Resultados reais das progressivas do Will.</p>
+    <div class="vaga">
+      <!-- ADICIONE AQUI: foto de antes (ex.: antes-1.jpg) -->
+      <div>Em breve: foto de antes</div>
+      <!-- ADICIONE AQUI: foto de depois (ex.: depois-1.jpg) -->
+      <div>Em breve: foto de depois</div>
+    </div>
+  </div>
+</section>
+
+<!-- CONHEÇA O SALÃO -->
+<section class="salao" id="salao">
+  <div class="wrap">
+    <!-- FOTO: recepção -->
+    <img src="recepcao.jpg" alt="Recepção iluminada com entrada de vidro, poltronas e jardim vertical" loading="lazy">
+    <div>
+      <h2>Conheça o salão</h2>
+      <p class="lead">Entrada de vidro direto na calçada da Assis Brasil, recepção iluminada e poltronas para esperar com conforto.</p>
+      <ul class="lista">
+        <li><strong>Fácil acesso:</strong> Av. Assis Brasil, 25, em frente ao Bourbon.</li>
+        <li><strong>Recepção aconchegante</strong> com poltronas e jardim vertical.</li>
+        <li><strong>Horário:</strong> abrimos a partir das 10h.</li>
+      </ul>
+      <a class="btn btn-pink" href="#contato">Ver como chegar</a>
+    </div>
+  </div>
+</section>
+
+<!-- DEPOIMENTOS -->
+<section class="depo" id="depoimentos">
+  <div class="wrap">
+    <div class="centro">
+      <h2>O que dizem nossas clientes</h2>
+      <p class="lead">Avaliações reais do Google Maps.</p>
+    </div>
+    <div class="depoimentos">
+      <blockquote>
+        <span class="estrelas" aria-label="5 estrelas">★★★★★</span>
+        <p>“Melhor progressiva que já fiz, atendimento maravilhoso, um astral super bom, uma verdadeira terapia. Saio com o cabelo perfeito e com alegria, o tratamento funciona de verdade depois da primeira lavagem!”</p>
+        <cite>Cristina Pinheiro</cite>
+      </blockquote>
+      <blockquote>
+        <span class="estrelas" aria-label="5 estrelas">★★★★★</span>
+        <p>“Melhor progressiva da cidade, a única que alisa meu cabelo por muito tempo. Lugar alto astral e de fácil acesso, em frente ao Bourbon da Assis Brasil. Recomendo sempre.”</p>
+        <cite>Juliana</cite>
+      </blockquote>
+      <blockquote>
+        <span class="estrelas" aria-label="5 estrelas">★★★★★</span>
+        <p>“Profissionais excelentes. Minha progressiva não tem outra pessoa para fazer. Somente o Rei da Progressiva para mexer no meu cabelo!”</p>
+        <cite>Vera Medina</cite>
+      </blockquote>
+    </div>
+  </div>
+</section>
+
+<!-- LOCALIZAÇÃO -->
+<section class="contato" id="contato">
+  <div class="wrap">
+    <div>
+      <h2>Localização e contato</h2>
+      <dl class="info">
+        <div><dt>Endereço</dt><dd>Av. Assis Brasil, 25, São João<br>Porto Alegre - RS, 91010-004<br>Em frente ao Bourbon Assis Brasil</dd></div>
+        <div><dt>Horário</dt><dd>Abre às 10:00</dd></div>
+        <div><dt>WhatsApp</dt><dd>(51) 99650-4002</dd></div>
+      </dl>
+      <div class="botoes">
+        <a class="btn btn-pink" href="https://wa.me/5551996504002?text=Ol%C3%A1%20Will!%20Vi%20o%20site%20do%20Sal%C3%A3o%20Fios%20e%20Formas%20e%20gostaria%20de%20saber%20valores%20e%20hor%C3%A1rios%20para%20progressiva." target="_blank" rel="noopener">Chamar no WhatsApp</a>
+      </div>
+    </div>
+    <div class="mapa">
+      <iframe title="Mapa do Salão Fios e Formas na Av. Assis Brasil, Porto Alegre" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+        src="https://www.google.com/maps?q=Av.+Assis+Brasil,+25+-+S%C3%A3o+Jo%C3%A3o,+Porto+Alegre+-+RS,+91010-004&amp;output=embed"></iframe>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>© Salão Fios e Formas · Will, o Rei da Progressiva · Porto Alegre - RS</footer>
+
+<a class="zap" href="https://wa.me/5551996504002?text=Ol%C3%A1%20Will!%20Vi%20o%20site%20do%20Sal%C3%A3o%20Fios%20e%20Formas%20e%20gostaria%20de%20saber%20valores%20e%20hor%C3%A1rios%20para%20progressiva." target="_blank" rel="noopener" aria-label="Chamar no WhatsApp">
+  <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3C8.8 3 3 8.7 3 15.8c0 2.4.7 4.7 1.9 6.600L3 29l6.800-1.800c1.800 1 3.900 1.500 6.100 1.500 7.200 0 13-5.700 13-12.800S23.200 3 16 3zm0 23.300c-1.900 0-3.800-.5-5.400-1.500l-.4-.2-4 1.100 1.100-3.900-.3-.4a10.200 10.200 0 0 1-1.600-5.500C5.400 10.200 10.200 5.500 16 5.500s10.600 4.700 10.600 10.400S21.800 26.300 16 26.300zm5.800-7.600c-.3-.2-1.900-.9-2.200-1s-.5-.2-.7.200-.8 1-1 1.200-.4.200-.7.100a8.600 8.600 0 0 1-4.300-3.700c-.3-.6.300-.5.900-1.700.1-.2 0-.4 0-.5l-1-2.300c-.2-.6-.5-.5-.7-.5h-.6a1.200 1.200 0 0 0-.9.400 3.800 3.800 0 0 0-1.200 2.800c0 1.700 1.200 3.300 1.400 3.500s2.400 3.700 5.800 5.100c2.100.9 2.900.9 4 .8.600-.1 1.900-.8 2.200-1.500s.3-1.400.2-1.500-.3-.2-.6-.4z"/></svg>
+</a>
+</body>
+</html>
